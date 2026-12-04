@@ -1,0 +1,96 @@
+[
+  {
+    "project": "RTF Extension",
+    "authors": [
+      [
+        "Guardian_50",
+        "Owner"
+      ],
+      [
+        "MomentariyModder",
+        "Designer"
+      ]
+    ],
+    "source": "https://modrinth.com/resourcepack/rtf-extension",
+    "version": "Jc3ynK1l",
+    "original_archive_sha512": "8a0ef134a4aafb1420be139259591a5bd7182f978fb1e1f8309186a03d982f5aafe02a3735d03197485e32f5748be8a622051cbda097202a7bf4ed939b4e7e10",
+    "license": "AGPL-3.0-only",
+    "included": 2981,
+    "adaptation": "Выборка ключей из русского набора для модов в ATM11. Исходные переводы сохранены в selected-ru.json.",
+    "repository": "https://github.com/Kamas50/RTF_Extension"
+  },
+  {
+    "project": "MPLOCmods",
+    "authors": [
+      [
+        "Slava_vas",
+        "Owner"
+      ]
+    ],
+    "source": "https://modrinth.com/resourcepack/mploc_mods",
+    "version": "4Ph6g1ML",
+    "original_archive_sha512": "83151de7516bfda5caa329bd987722c623b1aaae024365863e8054f2b1821cb5f8776cb1427d7aae99857ae42a448f00cd2a9070158d52612d1041896fe9fcf4",
+    "license": "CC-BY-SA-4.0",
+    "included": 7510,
+    "adaptation": "Выборка ключей из русского набора для модов в ATM11. Исходные переводы сохранены в selected-ru.json.",
+    "repository": null,
+    "additional_selection": "mploc_mods/ATM10-Sky-26.1-selection.json",
+    "additional_modified": 156
+  },
+  {
+    "project": "Russian Translation and Correction - RTC",
+    "authors": [
+      [
+        "KlimeGM",
+        "Owner"
+      ]
+    ],
+    "source": "https://modrinth.com/resourcepack/russian-translation-and-correction",
+    "version": "J33cfywo",
+    "original_archive_sha512": "a2aa1563e2ffe2c28d803184ca8e309fe90446c340e1c6451d7af8a9caf2b70c37166409a825f89510eee8fd1912571d42e5ae51887d849d9392e15ca9f66a49",
+    "license": "MIT",
+    "included": 4,
+    "adaptation": "Выборка ключей из русского набора для модов в ATM11. Исходные переводы сохранены в selected-ru.json.",
+    "repository": null
+  },
+  {
+    "project": "Russian Translations and Fixes | Переводы модификаций на русский",
+    "authors": [
+      [
+        "Exelerium",
+        "Owner"
+      ]
+    ],
+    "source": "https://modrinth.com/resourcepack/rtf",
+    "version": "YSxTAlVL",
+    "original_archive_sha512": "9389876b0232b55df0bca2875c4dc2a352dfdc5d7c3917fb7f5fe97e09dde29597d512712ccb4aeb861f3e9f4d198b09cccfcacc25651a09930f5dc6d7813f94",
+    "license": "MIT",
+    "included": 2,
+    "adaptation": "Выборка ключей из русского набора для модов в ATM11. Исходные переводы сохранены в selected-ru.json.",
+    "repository": "https://github.com/Russian-Translations-and-Fixes/RTF"
+  },
+  {
+    "project": "Русская локализация для модов (Mods Russian Localization)",
+    "authors": [
+      [
+        "Inqurity",
+        "Вкладчик"
+      ],
+      [
+        "Deflecat",
+        "Owner"
+      ],
+      [
+        "RedmanEXE",
+        "Вкладчик"
+      ]
+    ],
+    "source": "https://modrinth.com/resourcepack/mods-ru",
+    "version": "vCr4Macu",
+    "original_archive_sha512": "7736cc4320c498d2a056c12f7ea11b40adc6b9fb7c888f624601b5b5c444545402f91551d75072f97e22f39d25788980755e9d773f3deb86360e4736124c271c",
+    "license": "MIT",
+    "included": 8,
+    "adaptation": "Выборка ключей из русского набора для модов в ATM11. Исходные переводы сохранены в selected-ru.json.",
+    "repository": "https://github.com/RushanM/Minecraft-Mods-Russian-Translation"
+  }
+]
