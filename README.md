@@ -23,7 +23,7 @@ All the Mods 11 объединяет автоматизацию, магию и �
 
 Перевод и адаптация - BERN. Если автор сборки попросит, сниму публикацию.
 
-[Канал BERN в Telegram](https://t.me/bern_000)
+[Канал BERN в Telegram](https://t.me/bern_000) · [Boosty](https://boosty.to/bernkas) · [Patreon](https://www.patreon.com/c/bernkas/)
 
 #ATM11 #AllTheMods11 #AllTheMods #Minecraft #Русификатор
 
